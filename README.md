@@ -1,7 +1,8 @@
-# 🎮 GameReview Analytics
+# 🎮 GTA6 Review
+
 ### Gaming Reviews Analysis & Sentiment Insights
 
-GameReview Analytics is a Python-based data analysis project that explores gaming reviews from PlayStation 5 and Xbox Series X. The project aims to uncover patterns in player ratings, compare platform performance, and understand player opinions through data analysis and Natural Language Processing (NLP).
+**GTA6 Review** is a Python-based data analysis project that explores gaming reviews from PlayStation 5 and Xbox Series X. The project aims to uncover patterns in player ratings, compare platform performance, and understand player opinions through data analysis and Natural Language Processing (NLP).
 
 The goal is to transform raw gaming reviews into meaningful insights using Python, Pandas, data visualization, and sentiment analysis.
 
@@ -58,7 +59,7 @@ The following features are planned:
 ## 📂 Project Structure
 
 ```text
-GameReview-Analytics/
+GTA6-Review/
 │
 ├── reviews.csv
 ├── cleaned_reviews.csv
