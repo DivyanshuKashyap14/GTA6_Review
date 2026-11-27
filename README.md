@@ -2,99 +2,159 @@
 
 ### Gaming Reviews Analysis & Sentiment Insights
 
-**GTA6 Review** is a Python-based data analysis project that explores gaming reviews from PlayStation 5 and Xbox Series X. The project aims to uncover patterns in player ratings, compare platform performance, and understand player opinions through data analysis and Natural Language Processing (NLP).
+GTA6 Review is a Python-based data analysis project that explores gaming reviews from PlayStation 5 and Xbox Series X.
 
-The goal is to transform raw gaming reviews into meaningful insights using Python, Pandas, data visualization, and sentiment analysis.
+The project focuses on understanding player opinions, analyzing numerical ratings, comparing platform performance, and extracting meaningful insights from review text using Natural Language Processing (NLP).
 
----
+The goal is to transform raw gaming reviews into meaningful insights through Python, Pandas, data visualization, and sentiment analysis.
 
-## 🚀 Project Overview
+## 🎯 Project Objectives
 
-This project analyzes a dataset containing **51,385 gaming reviews** across two gaming platforms:
+- Analyze gaming reviews from different platforms.
+- Understand the distribution of player ratings.
+- Compare review sentiment between PS5 and Xbox Series X.
+- Perform sentiment analysis using NLP techniques.
+- Identify commonly used words in positive and negative reviews.
+- Discover patterns and interesting insights from player feedback.
 
-- 🎮 PlayStation 5
-- 🎮 Xbox Series X
+## 📂 Dataset Information
 
-By analyzing review scores, publication dates, and written feedback, the project aims to understand player satisfaction and identify trends in gaming experiences.
-
-## 📊 Dataset Information
-
-The dataset contains the following columns:
+The dataset contains **51,385 gaming reviews** with the following columns:
 
 | Column | Description |
 |---|---|
 | `platform` | Gaming platform |
 | `review_id` | Unique review identifier |
-| `published_date` | Review publication date |
-| `score` | User rating (0–10) |
-| `review_text` | Written gaming review |
+| `published_date` | Date the review was published |
+| `score` | Numerical rating from 0 to 10 |
+| `review_text` | Written player review |
 
-**Dataset size:** 51,385 rows × 5 columns.
+Platforms included:
+- PlayStation 5
+- Xbox Series X
 
 ## 🛠️ Technologies Used
 
-- **Python** – Programming language
-- **Pandas** – Data manipulation and analysis
-- **NumPy** – Numerical operations
-- **Matplotlib** – Data visualization
-- **Seaborn** – Statistical visualization
-- **Jupyter Notebook** – Development environment
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- VADER Sentiment Analysis
+- Jupyter Notebook
 
-Additional NLP libraries will be introduced during the sentiment analysis stage.
+## 📊 Project Work Completed
 
-## 📌 Project Features
+### Day 1 – Data Understanding & Cleaning
+- Loaded and explored the dataset.
+- Checked dataset dimensions, data types, and missing values.
+- Examined duplicate records and review IDs.
+- Converted publication dates into datetime format.
+- Cleaned text and column names.
+- Saved the cleaned dataset.
 
-The following features are planned:
+### Day 2 – Exploratory Data Analysis (EDA)
+- Analyzed the number of reviews for each platform.
+- Compared average numerical ratings.
+- Visualized rating distributions.
+- Explored monthly review activity.
 
-- Data cleaning and preprocessing
-- Gaming platform comparison
-- Rating distribution analysis
-- Average rating analysis
-- Time-based review analysis
-- Sentiment analysis of written reviews
-- Frequently used word analysis
-- WordCloud visualization
-- Insights and conclusions
+### Day 3 – Sentiment Analysis Using NLP
+- Implemented VADER sentiment analysis.
+- Calculated compound sentiment scores.
+- Classified reviews into Positive, Negative, and Neutral.
+- Compared sentiment percentages across platforms.
+- Saved the sentiment-analyzed dataset.
 
-## 📂 Project Structure
+### Day 4 – Advanced Analysis & Insights
+- Analyzed sentiment scores against numerical ratings.
+- Compared average sentiment across platforms.
+- Identified mismatches between numerical ratings and text sentiment.
+- Extracted frequently used words from positive and negative reviews.
+- Explored common themes in player feedback.
+
+### Day 5 – Professional Data Visualization
+Created and saved three project visualizations:
+
+1. Overall sentiment distribution.
+2. Sentiment comparison between PS5 and Xbox Series X.
+3. Numerical rating distribution.
+
+## 📈 Visualizations
+
+### 1. Sentiment Distribution
+
+![Sentiment Distribution](visualizations/sentiment_distribution.png)
+
+### 2. Platform Sentiment Comparison
+
+![Platform Sentiment Comparison](visualizations/platform_sentiment_comparison.png)
+
+### 3. Rating Distribution
+
+![Rating Distribution](visualizations/rating_distribution.png)
+
+## 🔍 Key Project Insights
+
+- Positive reviews: **25,117**
+- Negative reviews: **19,228**
+- Neutral reviews: **7,040**
+- Xbox Series X had a slightly higher average sentiment score (0.139629) than PS5 (0.119874).
+- Higher numerical ratings generally corresponded to higher average text sentiment.
+- A total of 11,709 reviews showed a mismatch between numerical ratings and text sentiment, approximately 22.79%.
+- Positive reviews frequently discussed story, world, and graphics.
+- Negative reviews frequently included terms such as boring, FPS, and bugs.
+
+## ⚠️ Limitations
+
+- VADER is primarily designed for English text.
+- The dataset contains multilingual reviews, which may affect sentiment classification accuracy.
+- Sarcasm, slang, and context can also lead to incorrect sentiment classifications.
+- Word frequency does not always indicate whether a word is being used positively or negatively.
+
+## 📁 Project Structure
 
 ```text
 GTA6-Review/
 │
 ├── reviews.csv
 ├── cleaned_reviews.csv
+├── sentiment_reviews.csv
 ├── GTA6_Review.ipynb
 ├── README.md
 │
-└── requirements.txt
+└── visualizations/
+    ├── sentiment_distribution.png
+    ├── platform_sentiment_comparison.png
+    └── rating_distribution.png
 ```
 
-## 🔍 Current Progress
+## 🚀 How to Run the Project
 
-**Day 1 – Data Understanding & Cleaning: Completed ✅**
+1. Clone this repository:
 
-- Loaded and explored the dataset.
-- Examined dataset dimensions and data types.
-- Checked missing values.
-- Investigated duplicate records and review IDs.
-- Validated rating values.
-- Converted publication dates into datetime format.
-- Created a cleaned dataset.
+```bash
+git clone https://github.com/DivyanshuKashyap14/GTA6_Review.git
+```
 
-**Day 2 onwards – Exploratory Data Analysis and NLP: In Progress / Planned**
+2. Open the project folder.
 
-## 🎯 Project Goals
+3. Install the required libraries:
 
-- Discover meaningful patterns in gaming reviews.
-- Compare player ratings across gaming platforms.
-- Understand player satisfaction.
-- Extract useful insights from unstructured review text.
-- Develop practical experience in Python-based data analysis and NLP.
+```bash
+pip install pandas numpy matplotlib seaborn vaderSentiment jupyter
+```
 
-## 👨‍💻 Author
+4. Launch Jupyter Notebook:
 
-Developed as a personal learning project to strengthen my skills in Python, Data Analysis, Data Visualization, and Natural Language Processing.
+```bash
+jupyter notebook
+```
 
----
+5. Open `GTA6_Review.ipynb` and run the cells.
 
-⭐ If you find this project interesting, feel free to explore the repository!
+## 👨‍💻 Project Status
+
+**Completed through Day 5 – Data Analysis and Visualization.**
+
+This project demonstrates practical applications of Python, data analysis, data visualization, and NLP on real-world-style gaming review data.
